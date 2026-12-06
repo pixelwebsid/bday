@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Birthday 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- floating hearts in the background -->
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <!-- ================= 1. PHOTOS ================= -->
+  <section class="section hero" id="hero">
+    <h1 class="hero-title">For <span class="js-name">You</span></h1>
+    <p class="hero-sub js-hero-sub"></p>
+    <div class="polaroids" id="polaroids"></div>
+    <div class="scroll-hint">scroll<span>⌄</span></div>
+  </section>
+
+  <!-- ================= 2. GIFT BOX ================= -->
+  <section class="section gift-section" id="gift">
+    <h2 class="section-title">A little something for you</h2>
+    <p class="section-sub" id="giftHint">tap the box 🎁</p>
+
+    <div class="gift-stage">
+      <div class="card" id="card" aria-hidden="true">
+        <div class="card-inner">
+          <div class="card-heart">💌</div>
+          <p class="card-question js-card-question"></p>
+          <div class="card-buttons">
+            <button class="btn btn-yes" id="yesBtn">Yes 💖</button>
+            <button class="btn btn-no" id="noBtn">No</button>
+          </div>
+          <p class="card-reply" id="cardReply"></p>
+        </div>
+      </div>
+
+      <button class="gift" id="gift-box" aria-label="Open the gift">
+        <span class="gift-lid">
+          <span class="bow"><span class="bow-l"></span><span class="bow-r"></span><span class="bow-knot"></span></span>
+        </span>
+        <span class="gift-body"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ================= 3. FLOWERS ================= -->
+  <section class="section flower-section" id="flowers">
+    <h2 class="section-title">Flowers for my flower</h2>
+    <p class="section-sub">go on, press it 🌸</p>
+    <button class="flower-btn" id="flowerBtn">
+      <span class="flower-btn-icon">💐</span>
+      <span>Press for flowers</span>
+    </button>
+  </section>
+
+  <!-- ================= 4. RADIO ================= -->
+  <section class="section radio-section" id="radio">
+    <h2 class="section-title">Now playing, just for you</h2>
+    <p class="section-sub" id="radioHint">turn up the volume 🔊</p>
+
+    <div class="radio" id="radioBox">
+      <div class="antenna"></div>
+      <div class="radio-handle"></div>
+      <div class="radio-body">
+        <div class="speaker"></div>
+        <div class="radio-right">
+          <div class="display">
+            <div class="dial-scale">
+              <span>88</span><span>92</span><span>96</span><span>100</span><span>104</span><span>108</span>
+            </div>
+            <div class="needle" id="needle"></div>
+            <div class="marquee"><span id="songLabel"></span></div>
+          </div>
+          <div class="eq" id="eq">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="controls">
+            <span class="knob"></span>
+            <button class="play-btn" id="playBtn" aria-label="Play / pause">▶</button>
+            <span class="knob"></span>
+          </div>
+        </div>
+      </div>
+      <div class="radio-feet"><span></span><span></span></div>
+    </div>
+    <audio id="song" preload="auto" loop playsinline></audio>
+  </section>
+
+  <!-- ================= 5. MESSAGE ================= -->
+  <section class="section message-section" id="message">
+    <div class="letter">
+      <h2 class="bday-title">Happy Birthday Dear <span class="js-name"></span></h2>
+      <div class="letter-body" id="letterBody"></div>
+      <p class="signature js-signature"></p>
+    </div>
+  </section>
+
+  <!-- ================= 6. DECORATIONS ================= -->
+  <section class="section decor-section" id="decor">
+    <div class="bunting" id="bunting"></div>
+    <div class="static-confetti" id="staticConfetti"></div>
+    <div class="balloons" id="balloons"></div>
+    <div class="party-row">
+      <span class="popper left">🎉</span>
+      <div class="cake">🎂</div>
+      <span class="popper right">🎉</span>
+    </div>
+    <p class="footer-text js-footer"></p>
+    <div id="bottomSentinel" class="sentinel"></div>
+  </section>
+
+  <!-- layers for effects -->
+  <div id="fxLayer" class="fx-layer" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
